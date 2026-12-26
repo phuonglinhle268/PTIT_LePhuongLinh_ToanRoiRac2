@@ -1,8 +1,7 @@
 # PTIT - Toan Roi Rac 2
 
-## AmiCacDiemThenChot.cpp
-
 ```cpp
+// ==================== AmiCacDiemThenChot.cpp ====================
 #include <iostream>
 #include <queue>
 
@@ -77,11 +76,8 @@ int main() {
 
     return 0;
 }
-```
 
-## AmiDiHetCacTuyenDuong.cpp
-
-```cpp
+// ==================== AmiDiHetCacTuyenDuong.cpp ====================
 
 #include <iostream>
 #include <vector>
@@ -199,11 +195,8 @@ int main() {
 
     return 0;
 }
-```
 
-## AmiDungMangLienLac.cpp
-
-```cpp
+// ==================== AmiDungMangLienLac.cpp ====================
 #include <iostream>
 #include <vector>
 #include <queue>
@@ -276,11 +269,8 @@ int main() {
 
     return 0;
 }
-```
 
-## AmiGheDuCacDiemHen.cpp
-
-```cpp
+// ==================== AmiGheDuCacDiemHen.cpp ====================
 #include <iostream>
 #include <vector>
 
@@ -346,11 +336,8 @@ int main() {
 
     return 0;
 }
-```
 
-## AmiLenPlanGiaoThu.cpp
-
-```cpp
+// ==================== AmiLenPlanGiaoThu.cpp ====================
 #include <iostream>
 
 using namespace std;
@@ -433,11 +420,8 @@ int main() {
 
     return 0;
 }
-```
 
-## AmiLenPlanGiaoThu_Floyd.cpp
-
-```cpp
+// ==================== AmiLenPlanGiaoThu_Floyd.cpp ====================
 #include <iostream>
 
 using namespace std;
@@ -503,11 +487,8 @@ int main() {
 
     return 0;
 }
-```
 
-## AmiSoTayKetNoi.cpp
-
-```cpp
+// ==================== AmiSoTayKetNoi.cpp ====================
 #include <iostream>
 
 using namespace std;
@@ -556,11 +537,8 @@ int main() {
 
     return 0;
 }
-```
 
-## AmiSoTayKetNoi_2.cpp
-
-```cpp
+// ==================== AmiSoTayKetNoi_2.cpp ====================
 #include <iostream>
 
 using namespace std;
@@ -611,11 +589,8 @@ int main() {
 
     return 0;
 }
-```
 
-## AmiTimDuongOAster.cpp
-
-```cpp
+// ==================== AmiTimDuongOAster.cpp ====================
 #include <iostream>
 #include <queue>
 
@@ -689,11 +664,8 @@ int main() {
 
     return 0;
 }
-```
 
-## CacNhomDiLaiCuaKiki.cpp
-
-```cpp
+// ==================== CacNhomDiLaiCuaKiki.cpp ====================
 #include <iostream>
 #include <vector>
 #include <stack>
@@ -772,11 +744,8 @@ int main() {
 
     return 0;
 }
-```
 
-## ChuyenGheThamTietKiem_Lina.cpp
-
-```cpp
+// ==================== ChuyenGheThamTietKiem_Lina.cpp ====================
 #include <iostream>
 #include <algorithm>
 #include <cstdio>
@@ -901,11 +870,8 @@ int main() {
 
     return 0;
 }
-```
 
-## ChuyenGheThamTietKiem_Mira.cpp
-
-```cpp
+// ==================== ChuyenGheThamTietKiem_Mira.cpp ====================
 #include <iostream>
 #include <algorithm>
 #include <cstdio>
@@ -1032,11 +998,8 @@ int main() {
 
     return 0;
 }
-```
 
-## ChuyenGheThamTietKiem_Nori.cpp
-
-```cpp
+// ==================== ChuyenGheThamTietKiem_Nori.cpp ====================
 #include <iostream>
 #include <vector>
 
@@ -1130,11 +1093,8 @@ int main() {
 
     return 0;
 }
-```
 
-## ChuyenGheThamTietKiem_Taro.cpp
-
-```cpp
+// ==================== ChuyenGheThamTietKiem_Taro.cpp ====================
 #include <iostream>
 #include <algorithm>
 #include <cstdio>
@@ -1272,11 +1232,8 @@ int main() {
 
     return 0;
 }
-```
 
-## KikiCacDiemThenChot.cpp
-
-```cpp
+// ==================== KikiCacDiemThenChot.cpp ====================
 #include <iostream>
 
 using namespace std;
@@ -1341,11 +1298,8 @@ int main() {
 
     return 0;
 }
-```
 
-## KikiDungMangLienLac.cpp
-
-```cpp
+// ==================== KikiDungMangLienLac.cpp ====================
 #include <iostream>
 #include <vector>
 #include <queue>
@@ -1414,11 +1368,8 @@ int main() {
 
     return 0;
 }
-```
 
-## KikiGheDuCacDiemHen.cpp
-
-```cpp
+// ==================== KikiGheDuCacDiemHen.cpp ====================
 #include <iostream>
 #include <vector>
 
@@ -1480,11 +1431,8 @@ int main() {
 
     return 0;
 }
-```
 
-## KikiLenPlanGiaoThu.cpp
-
-```cpp
+// ==================== KikiLenPlanGiaoThu.cpp ====================
 #include <iostream>
 
 using namespace std;
@@ -1569,11 +1517,8 @@ int main() {
 
     return 0;
 }
-```
 
-## KikiLenPlanGiaoThu_Floyd.cpp
-
-```cpp
+// ==================== KikiLenPlanGiaoThu_Floyd.cpp ====================
 #include <iostream>
 
 using namespace std;
@@ -1640,11 +1585,8 @@ int main() {
 
     return 0;
 }
-```
 
-## KikiPhanCongXuongAster.cpp
-
-```cpp
+// ==================== KikiPhanCongXuongAster.cpp ====================
 #include <iostream>
 #include <vector>
 #include <queue>
@@ -1758,11 +1700,8 @@ int main() {
 
     return 0;
 }
-```
 
-## KikiSoTayKetNoi.cpp
-
-```cpp
+// ==================== KikiSoTayKetNoi.cpp ====================
 #include <iostream>
 
 using namespace std;
@@ -1802,11 +1741,8 @@ int main() {
 
     return 0;
 }
-```
 
-## KikiTimDuongOAster.cpp
-
-```cpp
+// ==================== KikiTimDuongOAster.cpp ====================
 #include <iostream>
 
 using namespace std;
@@ -1870,11 +1806,8 @@ int main() {
 
     return 0;
 }
-```
 
-## LinaDiHetCacTuyenDuong.cpp
-
-```cpp
+// ==================== LinaDiHetCacTuyenDuong.cpp ====================
 #include <iostream>
 #include <vector>
 #include <stack>
@@ -2005,11 +1938,8 @@ int main() {
 
     return 0;
 }
-```
 
-## LinaDiQuaCacDiemBatBuoc.cpp
-
-```cpp
+// ==================== LinaDiQuaCacDiemBatBuoc.cpp ====================
 #include <iostream>
 #include <queue>
 
@@ -2075,11 +2005,8 @@ int main() {
 
     return 0;
 }
-```
 
-## LinaKiemTraTuyenDuong1Chieu.cpp
-
-```cpp
+// ==================== LinaKiemTraTuyenDuong1Chieu.cpp ====================
 #include <iostream>
 
 using namespace std;
@@ -2154,11 +2081,8 @@ int main() {
 
     return 0;
 }
-```
 
-## LinaLenPlanGiaoThu.cpp
-
-```cpp
+// ==================== LinaLenPlanGiaoThu.cpp ====================
 #include <iostream>
 
 using namespace std;
@@ -2234,11 +2158,8 @@ int main() {
 
     return 0;
 }
-```
 
-## LinaLenPlanGiaoThu_Floyd.cpp
-
-```cpp
+// ==================== LinaLenPlanGiaoThu_Floyd.cpp ====================
 #include <iostream>
 
 using namespace std;
@@ -2296,11 +2217,8 @@ int main() {
 
     return 0;
 }
-```
 
-## LinaPhanCongXuongAster.cpp
-
-```cpp
+// ==================== LinaPhanCongXuongAster.cpp ====================
 #include <iostream>
 #include <queue>
 #include <algorithm>
@@ -2399,11 +2317,8 @@ int main() {
 
     return 0;
 }
-```
 
-## LinaSoTayKetNoi.cpp
-
-```cpp
+// ==================== LinaSoTayKetNoi.cpp ====================
 #include <iostream>
 
 using namespace std;
@@ -2455,11 +2370,8 @@ int main() {
 
     return 0;
 }
-```
 
-## LinaSoTayKetNoi_2.cpp
-
-```cpp
+// ==================== LinaSoTayKetNoi_2.cpp ====================
 #include <iostream>
 
 using namespace std;
@@ -2510,11 +2422,8 @@ int main() {
 
     return 0;
 }
-```
 
-## MangKetNoiMaxCuaAmi.cpp
-
-```cpp
+// ==================== MangKetNoiMaxCuaAmi.cpp ====================
 #include <iostream>
 #include <vector>
 #include <algorithm>
@@ -2608,11 +2517,8 @@ int main() {
 
     return 0;
 }
-```
 
-## MangKetNoiMaxCuaKiki.cpp
-
-```cpp
+// ==================== MangKetNoiMaxCuaKiki.cpp ====================
 
 #include <iostream>
 #include <vector>
@@ -2712,11 +2618,8 @@ int main() {
 
     return 0;
 }
-```
 
-## MangKetNoiMaxCuaMira.cpp
-
-```cpp
+// ==================== MangKetNoiMaxCuaMira.cpp ====================
 #include <iostream>
 #include <vector>
 #include <algorithm>
@@ -2803,11 +2706,8 @@ int main() {
 
     return 0;
 }
-```
 
-## MangKetNoiMaxCuaSora.cpp
-
-```cpp
+// ==================== MangKetNoiMaxCuaSora.cpp ====================
 
 #include <iostream>
 #include <vector>
@@ -2904,11 +2804,8 @@ int main() {
 
     return 0;
 }
-```
 
-## MangKetNoiTIetKiem_Lina.cpp
-
-```cpp
+// ==================== MangKetNoiTIetKiem_Lina.cpp ====================
 #include <iostream>
 #include <vector>
 #include <algorithm>
@@ -2993,11 +2890,8 @@ int main() {
 
     return 0;
 }
-```
 
-## MangKetNoiTIetKiem_Mira.cpp
-
-```cpp
+// ==================== MangKetNoiTIetKiem_Mira.cpp ====================
 #include <iostream>
 #include <vector>
 #include <algorithm>
@@ -3070,11 +2964,8 @@ int main() {
 
     return 0;
 }
-```
 
-## MangKetNoiTIetKiem_Nori.cpp
-
-```cpp
+// ==================== MangKetNoiTIetKiem_Nori.cpp ====================
 #include <iostream>
 #include <vector>
 #include <algorithm>
@@ -3155,11 +3046,8 @@ int main() {
 
     return 0;
 }
-```
 
-## MangKetNoiTIetKiem_Taro.cpp
-
-```cpp
+// ==================== MangKetNoiTIetKiem_Taro.cpp ====================
 #include <iostream>
 #include <vector>
 #include <algorithm>
@@ -3270,11 +3158,8 @@ int main() {
 
     return 0;
 }
-```
 
-## MiraDiHetCacTuyenDuong.cpp
-
-```cpp
+// ==================== MiraDiHetCacTuyenDuong.cpp ====================
 #include <iostream>
 #include <vector>
 #include <stack>
@@ -3391,11 +3276,8 @@ int main() {
 
     return 0;
 }
-```
 
-## MiraKhaoSatNhungCayCau.cpp
-
-```cpp
+// ==================== MiraKhaoSatNhungCayCau.cpp ====================
 #include <iostream>
 
 using namespace std;
@@ -3465,11 +3347,8 @@ int main() {
 
     return 0;
 }
-```
 
-## MiraLenPlanGiaoThu.cpp
-
-```cpp
+// ==================== MiraLenPlanGiaoThu.cpp ====================
 #include <iostream>
 
 using namespace std;
@@ -3541,11 +3420,8 @@ int main() {
 
     return 0;
 }
-```
 
-## MiraSoTayKetNoi.cpp
-
-```cpp
+// ==================== MiraSoTayKetNoi.cpp ====================
 #include <iostream>
 
 using namespace std;
@@ -3593,11 +3469,8 @@ int main() {
 
     return 0;
 }
-```
 
-## MiraSoTayKetNoi_2.cpp
-
-```cpp
+// ==================== MiraSoTayKetNoi_2.cpp ====================
 #include <iostream>
 
 using namespace std;
@@ -3650,11 +3523,8 @@ int main() {
 
     return 0;
 }
-```
 
-## MiraVanChuyenQuaAster.cpp
-
-```cpp
+// ==================== MiraVanChuyenQuaAster.cpp ====================
 #include <iostream>
 #include <queue>
 #include <algorithm>
@@ -3752,11 +3622,8 @@ int main() {
 
     return 0;
 }
-```
 
-## NhungKhuPhoCuaMira.cpp
-
-```cpp
+// ==================== NhungKhuPhoCuaMira.cpp ====================
 #include <iostream>
 #include <algorithm>
 
@@ -3816,11 +3683,8 @@ int main() {
 
     return 0;
 }
-```
 
-## NhungKhuPhoCuaNori.cpp
-
-```cpp
+// ==================== NhungKhuPhoCuaNori.cpp ====================
 #include <iostream>
 #include <algorithm>
 
@@ -3873,11 +3737,8 @@ int main() {
 
     return 0;
 }
-```
 
-## NhungKhuPhoCuaTaro.cpp
-
-```cpp
+// ==================== NhungKhuPhoCuaTaro.cpp ====================
 #include <iostream>
 #include <queue>
 #include <algorithm>
@@ -3940,11 +3801,8 @@ int main() {
 
     return 0;
 }
-```
 
-## NoriGheDuCacDiemHen.cpp
-
-```cpp
+// ==================== NoriGheDuCacDiemHen.cpp ====================
 #include <iostream>
 #include <vector>
 
@@ -4006,11 +3864,8 @@ int main() {
 
     return 0;
 }
-```
 
-## NoriLenPlanGiaoThu.cpp
-
-```cpp
+// ==================== NoriLenPlanGiaoThu.cpp ====================
 #include <iostream>
 
 using namespace std;
@@ -4085,11 +3940,8 @@ int main() {
 
     return 0;
 }
-```
 
-## NoriLenPlanGiaoThu_Floyd.cpp
-
-```cpp
+// ==================== NoriLenPlanGiaoThu_Floyd.cpp ====================
 #include <iostream>
 
 using namespace std;
@@ -4148,11 +4000,8 @@ int main() {
 
     return 0;
 }
-```
 
-## NoriPhanCongXuongAster.cpp
-
-```cpp
+// ==================== NoriPhanCongXuongAster.cpp ====================
 #include <iostream>
 #include <queue>
 #include <algorithm>
@@ -4247,11 +4096,8 @@ int main() {
 
     return 0;
 }
-```
 
-## NoriSoTayKetNoi.cpp
-
-```cpp
+// ==================== NoriSoTayKetNoi.cpp ====================
 #include <iostream>
 
 using namespace std;
@@ -4301,11 +4147,8 @@ int main(){
 	}
 	return 0;
 }
-```
 
-## NoriSoTayKetNoi_2.cpp
-
-```cpp
+// ==================== NoriSoTayKetNoi_2.cpp ====================
 #include <iostream>
 
 using namespace std;
@@ -4362,11 +4205,8 @@ int main() {
 
     return 0;
 }
-```
 
-## NoriToChucDuong1Chieu.cpp
-
-```cpp
+// ==================== NoriToChucDuong1Chieu.cpp ====================
 #include <iostream>
 
 using namespace std;
@@ -4445,11 +4285,8 @@ int main() {
 
     return 0;
 }
-```
 
-## SoraDungMangLienLac.cpp
-
-```cpp
+// ==================== SoraDungMangLienLac.cpp ====================
 #include <iostream>
 #include <vector>
 #include <queue>
@@ -4517,11 +4354,8 @@ int main() {
 
     return 0;
 }
-```
 
-## SoraGheDuCacDiemHen.cpp
-
-```cpp
+// ==================== SoraGheDuCacDiemHen.cpp ====================
 #include <iostream>
 #include <vector>
 
@@ -4584,11 +4418,8 @@ int main() {
 
     return 0;
 }
-```
 
-## SoraKiemTraTuyenDuong1Chieu.cpp
-
-```cpp
+// ==================== SoraKiemTraTuyenDuong1Chieu.cpp ====================
 #include <bits/stdc++.h>
 using namespace std;
 
@@ -4664,11 +4495,8 @@ int main()
 
     return 0;
 }
-```
 
-## SoraLenPlanGiaoThu.cpp
-
-```cpp
+// ==================== SoraLenPlanGiaoThu.cpp ====================
 #include <iostream>
 
 using namespace std;
@@ -4727,11 +4555,8 @@ int main() {
 
     return 0;
 }
-```
 
-## SoraLenPlanGiaoThu_Dijkstra.cpp
-
-```cpp
+// ==================== SoraLenPlanGiaoThu_Dijkstra.cpp ====================
 #include <iostream>
 
 using namespace std;
@@ -4899,11 +4724,8 @@ int main() {
 
 //     return 0;
 // }
-```
 
-## SoraPhanCongXuongAster.cpp
-
-```cpp
+// ==================== SoraPhanCongXuongAster.cpp ====================
 #include <iostream>
 #include <vector>
 #include <queue>
@@ -5021,11 +4843,8 @@ int main() {
 
     return 0;
 }
-```
 
-## SoraSoTayKetNoi.cpp
-
-```cpp
+// ==================== SoraSoTayKetNoi.cpp ====================
 #include <iostream>
 
 using namespace std;
@@ -5077,11 +4896,8 @@ int main() {
 
     return 0;
 }
-```
 
-## SoraSoTayKetNoi_2.cpp
-
-```cpp
+// ==================== SoraSoTayKetNoi_2.cpp ====================
 #include <iostream>
 
 using namespace std;
@@ -5130,11 +4946,8 @@ int main() {
 
     return 0;
 }
-```
 
-## SoraToChucDuong1Chieu.cpp
-
-```cpp
+// ==================== SoraToChucDuong1Chieu.cpp ====================
 #include <iostream>
 #include <algorithm>
 
@@ -5222,11 +5035,8 @@ int main() {
 
     return 0;
 }
-```
 
-## TaroDiHetCacTuyenDuong.cpp
-
-```cpp
+// ==================== TaroDiHetCacTuyenDuong.cpp ====================
 #include <iostream>
 #include <vector>
 #include <stack>
@@ -5355,11 +5165,8 @@ int main() {
 
     return 0;
 }
-```
 
-## TaroDiQuaCacDiemBatBuoc.cpp
-
-```cpp
+// ==================== TaroDiQuaCacDiemBatBuoc.cpp ====================
 #include <iostream>
 
 using namespace std;
@@ -5415,11 +5222,8 @@ int main() {
 
     return 0;
 }
-```
 
-## TaroLenPlanGiaoThu.cpp
-
-```cpp
+// ==================== TaroLenPlanGiaoThu.cpp ====================
 #include <iostream>
 
 using namespace std;
@@ -5486,11 +5290,8 @@ int main() {
 
     return 0;
 }
-```
 
-## TaroLenPlanGiaoThu_Bellman_Ford.cpp
-
-```cpp
+// ==================== TaroLenPlanGiaoThu_Bellman_Ford.cpp ====================
 #include <iostream>
 
 using namespace std;
@@ -5582,11 +5383,8 @@ int main() {
 
     return 0;
 }
-```
 
-## TaroSoTayKetNoi.cpp
-
-```cpp
+// ==================== TaroSoTayKetNoi.cpp ====================
 #include <iostream>
 using namespace std;
 
@@ -5624,11 +5422,8 @@ int main(){
 	}
 	return 0;
 }
-```
 
-## TaroSoTayKetNoi_2.cpp
-
-```cpp
+// ==================== TaroSoTayKetNoi_2.cpp ====================
 #include <iostream>
 
 using namespace std;
@@ -5672,11 +5467,8 @@ int main() {
 
     return 0;
 }
-```
 
-## TaroVanChuyenQuaAster.cpp
-
-```cpp
+// ==================== TaroVanChuyenQuaAster.cpp ====================
 #include <iostream>
 #include <queue>
 #include <algorithm>
@@ -5774,5 +5566,5 @@ int main() {
 
     return 0;
 }
-```
 
+```
